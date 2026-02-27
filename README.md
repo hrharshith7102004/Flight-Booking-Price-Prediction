@@ -82,4 +82,4 @@ The goal is to understand pricing dynamics and build a reliable model that can e
 ---
 👤 Author
 H R Harshith
-Aspiring Data Analyst & BI Consultant
+Aspiring Data Analyst 
