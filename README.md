@@ -67,12 +67,18 @@ The dashboard provides **interactive visual storytelling** of flight pricing tre
 - **Page 1: Market Overview**
   - Class distribution (Economy vs Business)  
   - Airline pricing comparison  
-  - Stops impact on fares  
+  - Stops impact on fares
+    
+<img width="1362" height="777" alt="image" src="https://github.com/user-attachments/assets/1479f5c8-f3c5-40e8-a4f7-56031568d99d" />
+
 
 - **Page 2: Timing & Route Dynamics**
   - Price trends by days_left (lead time)  
   - Source vs destination city comparisons  
   - Interactive filters for airline and class  
+
+<img width="1372" height="772" alt="image" src="https://github.com/user-attachments/assets/3a905a23-617b-4bb5-b3da-7999d8f6a697" />
+
 
 **Key Insights:**
 - Economy dominates bookings (88.88%).  
