@@ -69,7 +69,8 @@ The dashboard provides **interactive visual storytelling** of flight pricing tre
   - Airline pricing comparison  
   - Stops impact on fares
     
-<img width="1362" height="777" alt="image" src="https://github.com/user-attachments/assets/1479f5c8-f3c5-40e8-a4f7-56031568d99d" />
+<img width="1368" height="772" alt="image" src="https://github.com/user-attachments/assets/41798eaf-e638-4046-9077-ec9ce0d0904b" />
+
 
 
 - **Page 2: Timing & Route Dynamics**
